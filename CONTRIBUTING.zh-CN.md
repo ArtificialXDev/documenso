@@ -1,5 +1,7 @@
 # 为 Documenso 做贡献
 
+[English](./CONTRIBUTING.md) | 简体中文
+
 > **我们已不再接受外部拉取请求。**
 >
 > 除了一小群我们直接联系的受信任贡献者之外，我们不再合并外部 PR。新的拉取请求通常会被关闭，并建议改为提交 issue。这是一项安全决策，而不是对你工作的评判。请阅读 [Why We're Pausing External Pull Requests](https://documenso.com/blog/why-we-re-pausing-external-pull-requests) 了解完整原因。
